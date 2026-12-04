@@ -9,8 +9,8 @@ All games are registered copyrights. Unauthorized copying or redistribution is p
 Worpuzz는 격자를 탐험하여 숨겨진 단어를 찾는 게임입니다!  
 Worpuzz is a game where you explore a grid to find hidden words!   
 
-(“Worpuzz”라는 이름은 “Word”와 “Puzzle”의 조합입니다.)  
-(The name “Worpuzz” is a combination of “Word” and “Puzzle.”)
+(“Worpuzzmate”라는 이름은 “Word”와 “Puzzle“과 “mate“의 조합입니다.)  
+(The name “Worpuzz” is a combination of “Word”, “Puzzle” and “mate“.)
 
 ### 🔎 게임 방법 / How to Play
 
