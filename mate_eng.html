@@ -45,10 +45,52 @@ body {
   align-items: center;
   padding: 10px;
 }
+.toolbar {
+  position: relative;
+  margin: 0 auto;   
+  padding: 6px 15px;    
+  background: transparent;
+  border: none;
+  width: 100%;
+  max-width: 480px; /* 그리드 크기에 맞추기 */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-sizing: border-box;
+  }
 
-.back-button { position: fixed; top: max(48px, env(safe-area-inset-top) + 20px); left: 22px; width: 44px; height: 44px; padding: 0; font-size: 1.8em; font-weight: bold;
-  background-color: #CFF9FF; color: #145454;
-  border-radius: 12px; border: none; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: all 0.3s ease; z-index: 100;}
+.toolbar h1 {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  margin: 0;
+   font-size: 3em;
+    color: #EF0;
+    white-space: nowrap;
+}
+
+.back-button {
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  max-width: 44px;
+  margin: 0;     
+  padding: 0;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8em;
+  font-weight: bold;
+  background-color: #CFF9FF;
+  color: #145454;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 100;
+}
 .back-button:hover { background-color: #1baf8f; color: #fff; }
 
 h1 { font-size: 3em; margin: 20px 0 10px; color: #EF0; text-align: center; }
@@ -164,24 +206,32 @@ footer p { color: #c3dbdb; font-size: 0.8rem; }
   .btn-container { margin: 15px 0; width: 95%; max-width: 480px; }
   button { font-size: 1em; padding: 12px 25px; flex: 1; max-width: 150px; }
 }
-
-@media (max-width: 480px) {
-  .back-button { top: max(30px, env(safe-area-inset-top) + 10px); left: 10px; width: 40px; height: 40px; font-size: 1.5em; }
+     @media (max-width: 600px) {
+.toolbar h1 {
+      font-size: 2.5em; 
+       }
 }
+
+@media (max-width: 480px) {  
+ .back-button { width: 40px; height: 40px; font-size: 1.5em; }
+    }    
+
 </style>
 <script src="end-screen.js"></script>
 </head>
 
 <body>
-
+<div class="toolbar"> 
 <button class="back-button" onclick="location.href='index.html'">
   <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
     <path d="M19 12H5M5 12L12 19M5 12L12 5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
   </svg>
 </button>
+  <h1 id="game-title">Worpuzzmate</h1>
+</div>
+
 
 <div class="game-header">
-  <h1 id="game-title">Worpuzzmate</h1>
   <p id="game-desc"></p>
 </div>
 
